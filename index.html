@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Moving Clouds Background -->
+    <div class="clouds">
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+    </div>
+
+    <!-- Weather Card -->
+    <section class="card">
+        <div class="search">
+            <input id="inp" type="text" placeholder="Search city" />
+            <button type="submit">
+                <svg width="11" height="11" viewBox="0 0 11 11" fill="none">
+                    <path
+                        d="M10.0867 10.0521L8.35266 8.31799M9.59125 5.34523C9.59125 7.67112 7.70575 9.55663 5.37986 9.55663C3.05396 9.55663 1.16846 7.67112 1.16846 5.34523C1.16846 3.01934 3.05396 1.13383 5.37986 1.13383C7.70575 1.13383 9.59125 3.01934 9.59125 5.34523Z"
+                        stroke="#475467" stroke-width="0.990917" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+        <div class="pic"></div>
+        <div class="cel"></div>
+        <div class="city"></div>
+        <div class="humidity"></div>
+        <div class="wind"></div>
+    </section>
+
+    <!-- Snowflakes and Raindrops Container -->
+    <div class="effects"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
